@@ -1,6 +1,6 @@
 cask "davish" do
-  version "1.19.0"
-  sha256 "ce451fb3a952e6dc1c5133f16a821c29dab79de8f43f30abdf1dc50fcda5b0e5"
+  version "1.19.1"
+  sha256 "062557794c66bea132a11e05ce88243c877ad5a003bd01f3892fd312277aad8d"
 
   url "https://github.com/2hjaito/davish/releases/download/v#{version}/Davish-v#{version}-macos-universal.zip"
   name "Davish"
